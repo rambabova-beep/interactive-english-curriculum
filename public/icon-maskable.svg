@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="50%" stop-color="#312e81"/>
+      <stop offset="100%" stop-color="#4338ca"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0f172a" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Full-bleed background with no rounded corners for maskable clipping -->
+  <rect width="512" height="512" fill="url(#bgGrad)"/>
+
+  <!-- Centered within 75% safe area -->
+  <g transform="translate(256, 256) scale(0.8) translate(-256, -256)" filter="url(#shadow)">
+    <!-- Open Book Pages / Gateway portal -->
+    <path d="M 256 370 C 230 350 160 344 110 352 C 102 353 96 347 96 339 L 96 174 C 96 166 103 160 112 159 C 165 152 230 158 256 182 C 282 158 347 152 400 159 C 409 160 416 166 416 174 L 416 339 C 416 347 410 353 402 352 C 352 344 282 350 256 370 Z" 
+          fill="#ffffff" />
+
+    <!-- Left Book page shaded detail -->
+    <path d="M 256 370 C 230 350 160 344 110 352 C 102 353 96 347 96 339 L 96 174 C 96 166 103 160 112 159 C 165 152 230 158 256 182 Z" 
+          fill="#f1f5f9" />
+
+    <!-- Spine spine shadow -->
+    <line x1="256" y1="182" x2="256" y2="370" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Gold Speech Bubbles / Dialogue & Language Audio Wings -->
+    <path d="M 190 135 C 190 105 220 80 256 80 C 292 80 322 105 322 135 C 322 148 315 160 302 169 L 306 195 L 280 185 C 272 188 264 190 256 190 C 220 190 190 165 190 135 Z"
+          fill="url(#goldGrad)" stroke="#b45309" stroke-width="4"/>
+
+    <!-- EN B1+ Monogram inside top dialogue -->
+    <text x="256" y="143" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="28" fill="#451a03" text-anchor="middle" letter-spacing="1">B1+</text>
+
+    <!-- Page text stylized lines -->
+    <line x1="130" y1="215" x2="225" y2="210" stroke="#94a3b8" stroke-width="6" stroke-linecap="round"/>
+    <line x1="130" y1="245" x2="225" y2="240" stroke="#94a3b8" stroke-width="6" stroke-linecap="round"/>
+    <line x1="130" y1="275" x2="200" y2="270" stroke="#94a3b8" stroke-width="6" stroke-linecap="round"/>
+
+    <line x1="287" y1="210" x2="382" y2="215" stroke="#94a3b8" stroke-width="6" stroke-linecap="round"/>
+    <line x1="287" y1="240" x2="382" y2="245" stroke="#94a3b8" stroke-width="6" stroke-linecap="round"/>
+    <line x1="287" y1="270" x2="357" y2="275" stroke="#94a3b8" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- Sparkling badge at the bottom -->
+    <g transform="translate(256, 395)">
+      <circle cx="0" cy="0" r="32" fill="url(#accentGrad)" stroke="#ffffff" stroke-width="4"/>
+      <path d="M 0 -18 L 5 -5 L 18 0 L 5 5 L 0 18 L -5 5 L -18 0 L -5 -5 Z" fill="#ffffff"/>
+    </g>
+  </g>
+</svg>

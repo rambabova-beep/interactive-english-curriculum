@@ -1,0 +1,7 @@
+{
+  "name": "Interactive English Curriculum",
+  "description": "An interactive English lesson platform featuring an AI translation bar, vocabulary flashcards, grammar and collocations, gap-fill reading exercises, listening comprehension with quizzes, and reflection portfolios for Teacher Marina.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
